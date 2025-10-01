@@ -83,6 +83,8 @@ A user can manage tasks through a web interface, including adding, viewing, upda
 - **FR-006**: System MUST allow users to delete tasks.
 - **FR-007**: System MUST display an empty table or list when there are no tasks.
 - **FR-008**: System MUST automatically set a default title for tasks with empty titles during updates.
+- **FR-009**: System MUST handle empty task lists gracefully by displaying a placeholder message.
+- **FR-010**: System MUST automatically assign a default title to tasks with empty titles.
 
 ### Key Entities *(include if feature involves data)*
 - **Task**: Represents a task with attributes: title (String), description (String, optional), and completion status (Boolean).
@@ -127,3 +129,4 @@ A user can manage tasks through a web interface, including adding, viewing, upda
 - Q: What should the system display when there are no tasks in the list? → A: Display an empty table or list.
 - Q: Are there any performance expectations for task operations (e.g., adding, updating)? → A: No specific performance expectations.
 - Q: How should the system handle invalid input for task updates (e.g., empty title)? → A: Automatically set a default title.
+- Q: What happens when the user tries to add a task without a title? → A: Automatically assign a default title.
